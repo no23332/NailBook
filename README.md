@@ -1,4 +1,4 @@
-# 💅 NailBook
+# NailBook
 
 An appointment manager for a nail salon, **built twice**: once as a native Android app and once
 with a cross-platform framework. Both versions have the same features and design, so you can
