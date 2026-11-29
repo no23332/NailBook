@@ -14,6 +14,14 @@ compare the two approaches side by side.
 | **Folder** | [`app/`](app/) | [`nailbook-rn/`](nailbook-rn/) |
 | **Tag** | [`native-ui`](../../tree/native-ui) | [`non-native-ui`](../../tree/non-native-ui) |
 
+## Screenshots
+
+| List | Details | Create (validation) | Edit (pre-filled) | Delete (confirm) |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/1-list.png" width="160" alt="Appointment list"> | <img src="docs/screenshots/2-details.png" width="160" alt="Appointment details"> | <img src="docs/screenshots/3-create-validation.png" width="160" alt="Create form with validation errors"> | <img src="docs/screenshots/4-edit.png" width="160" alt="Edit form filled in with current values"> | <img src="docs/screenshots/5-delete.png" width="160" alt="Delete confirmation dialog"> |
+
+<sub>Taken from the React Native version. The native Android app looks the same.</sub>
+
 ## Features
 
 - **List of appointments** showing the client name, date and time
